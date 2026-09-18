@@ -93,9 +93,6 @@ menu "Asserts"
 	config LV_USE_ASSERT_MEM_INTEGRITY
 		bool "LV_ASSERT_MEM_INTEGRITY"
 
-	config LV_USE_ASSERT_OBJ
-		bool "LV_ASSERT_OBJ"
-
 	config LV_ASSERT_HANDLER_INCLUDE
 		string "Assert handler header [DEPRECATED: use LV_ASSERT_CUSTOM_INCLUDE]"
 		default ""

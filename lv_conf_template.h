@@ -2345,9 +2345,6 @@
 /** LV_ASSERT_MEM_INTEGRITY */
 #define LV_USE_ASSERT_MEM_INTEGRITY 0
 
-/** LV_ASSERT_OBJ */
-#define LV_USE_ASSERT_OBJ 0
-
 /** Disable warning saying `LV_ASSERT_HANDLER_INCLUDE` is deprecated.
  *  This setting allows you to keep using old LVGL versions which rely on
  *  LV_ASSERT_HANDLER_INCLUDE without triggering a compiler warning.

@@ -2186,7 +2186,7 @@
 /** LV_ASSERT_NULL */
 #define LV_USE_ASSERT_NULL 0
 
-/** LV_ASSERT_STYLE */
+/** Style sentinel */
 #define LV_USE_ASSERT_STYLE 0
 
 /** LV_ASSERT_MEM_INTEGRITY */

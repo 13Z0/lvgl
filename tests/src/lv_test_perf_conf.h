@@ -1051,9 +1051,6 @@
         /** 1: Enable grid navigation */
         #define LV_USE_GRIDNAV 0
 
-        /** 1: Enable `lv_obj` fragment logic */
-        #define LV_USE_FRAGMENT 0
-
         /** 1: Support using images as font in label or span widgets */
         #define LV_USE_IMGFONT 0
 
@@ -1076,17 +1073,6 @@
             #if LV_IME_PINYIN_USE_K9_MODE == 1
                 #define LV_IME_PINYIN_K9_CAND_TEXT_NUM 3
             #endif /*LV_IME_PINYIN_USE_K9_MODE*/
-        #endif
-
-        /** 1: Enable file explorer.
-        *  - Requires: lv_table */
-        #define LV_USE_FILE_EXPLORER                     0
-        #if LV_USE_FILE_EXPLORER
-            /** Maximum length of path */
-            #define LV_FILE_EXPLORER_PATH_MAX_LEN        (128)
-            /** Quick access bar, 1:use, 0:do not use.
-            *  - Requires: lv_list */
-            #define LV_FILE_EXPLORER_QUICK_ACCESS        1
         #endif
 
         /** 1: Enable freetype font manager
